@@ -13,7 +13,7 @@
 ## 直接当命令行用
 
 ```bash
-git clone https://github.com/<your-account>/compress-video.git
+git clone https://github.com/andyleimc-source/compress-video.git
 cd compress-video
 ./scripts/compress-video.sh 你的视频.mp4
 ```
@@ -42,7 +42,7 @@ cd compress-video
 把仓库克隆/软链到 skills 目录,Claude 在你说"压缩这个视频"时会自动调用:
 
 ```bash
-git clone https://github.com/<your-account>/compress-video.git ~/.claude/skills/compress-video
+git clone https://github.com/andyleimc-source/compress-video.git ~/.claude/skills/compress-video
 ```
 
 之后对 Claude 说「帮我压缩 xxx.mp4」即可。
